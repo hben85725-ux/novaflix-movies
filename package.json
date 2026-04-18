@@ -1,0 +1,20 @@
+{
+  "name": "novaflix-movies",
+  "version": "1.0.0",
+  "description": "NovaFlix - Stream Movies & Series for Free",
+  "scripts": {
+    "dev": "npx http-server . -p 3000",
+    "build": "echo 'Static site - no build needed'",
+    "lint": "echo 'No linter configured'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "movies",
+    "streaming"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.16"
+  }
+}
